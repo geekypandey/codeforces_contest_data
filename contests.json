@@ -193005,6 +193005,98 @@
             ]
         },
         {
+            "id": 2294,
+            "name": "Codeforces Round 1139 (Div. 2)",
+            "type": "CF",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 7200,
+            "startTimeSeconds": 1796481300,
+            "relativeTimeSeconds": 39394,
+            "div": "2",
+            "problems": [
+                {
+                    "contestId": 2294,
+                    "index": "A",
+                    "name": "Domino String",
+                    "type": "PROGRAMMING",
+                    "points": 500.0,
+                    "tags": [
+                        "greedy"
+                    ],
+                    "solvedCount": 8927
+                },
+                {
+                    "contestId": 2294,
+                    "index": "B",
+                    "name": "Koshary II",
+                    "type": "PROGRAMMING",
+                    "points": 1000.0,
+                    "tags": [
+                        "constructive algorithms",
+                        "math"
+                    ],
+                    "solvedCount": 7712
+                },
+                {
+                    "contestId": 2294,
+                    "index": "C",
+                    "name": "Double Split Experiment",
+                    "type": "PROGRAMMING",
+                    "points": 1500.0,
+                    "tags": [
+                        "brute force",
+                        "data structures",
+                        "math"
+                    ],
+                    "solvedCount": 4964
+                },
+                {
+                    "contestId": 2294,
+                    "index": "D",
+                    "name": "Drama",
+                    "type": "PROGRAMMING",
+                    "points": 2000.0,
+                    "tags": [
+                        "bitmasks",
+                        "brute force",
+                        "dp"
+                    ],
+                    "solvedCount": 1476
+                },
+                {
+                    "contestId": 2294,
+                    "index": "E",
+                    "name": "Magnetic",
+                    "type": "PROGRAMMING",
+                    "points": 2250.0,
+                    "tags": [
+                        "dfs and similar",
+                        "dp",
+                        "graphs",
+                        "greedy",
+                        "shortest paths",
+                        "trees"
+                    ],
+                    "solvedCount": 310
+                },
+                {
+                    "contestId": 2294,
+                    "index": "F",
+                    "name": "Homecoming",
+                    "type": "PROGRAMMING",
+                    "points": 2750.0,
+                    "tags": [
+                        "dfs and similar",
+                        "dp",
+                        "implementation",
+                        "trees"
+                    ],
+                    "solvedCount": 64
+                }
+            ]
+        },
+        {
             "id": 2293,
             "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
             "type": "ICPC",
@@ -193012,7 +193104,17 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797258900,
-            "relativeTimeSeconds": -1425826
+            "relativeTimeSeconds": -738206
+        },
+        {
+            "id": 2295,
+            "name": "Codeforces Round (Div. 3)",
+            "type": "ICPC",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 8100,
+            "startTimeSeconds": 1796999700,
+            "relativeTimeSeconds": -479006
         },
         {
             "id": 2282,
@@ -193022,7 +193124,7 @@
             "frozen": false,
             "durationSeconds": 9000,
             "startTimeSeconds": 1796740500,
-            "relativeTimeSeconds": -907426
+            "relativeTimeSeconds": -219806
         },
         {
             "id": 2291,
@@ -193032,18 +193134,18 @@
             "frozen": false,
             "durationSeconds": 1209600,
             "startTimeSeconds": 1796727600,
-            "relativeTimeSeconds": -894526
+            "relativeTimeSeconds": -206906
         },
         {
             "id": 2286,
             "name": "Kotlin Heroes: Practice 15",
             "type": "ICPC",
-            "phase": "BEFORE",
+            "phase": "CODING",
             "frozen": false,
             "durationSeconds": 604800,
             "startTimeSeconds": 1796135400,
-            "relativeTimeSeconds": -302326
+            "relativeTimeSeconds": 385293
         }
     ],
-    "last_updated": "2026-11-28T02:31:55.696728+00:00"
+    "last_updated": "2026-12-06T01:32:13.984222+00:00"
 }

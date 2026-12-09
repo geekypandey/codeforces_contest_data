@@ -193097,6 +193097,152 @@
             ]
         },
         {
+            "id": 2282,
+            "name": "Kotlin Heroes: Episode 15",
+            "type": "ICPC",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 9000,
+            "startTimeSeconds": 1796740500,
+            "relativeTimeSeconds": 50479,
+            "div": "kotlin",
+            "problems": [
+                {
+                    "contestId": 2282,
+                    "index": "A",
+                    "name": "Nearest Exit",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special",
+                        "implementation"
+                    ],
+                    "solvedCount": 685
+                },
+                {
+                    "contestId": 2282,
+                    "index": "B",
+                    "name": "Subscription Extensions",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special",
+                        "implementation"
+                    ],
+                    "solvedCount": 324
+                },
+                {
+                    "contestId": 2282,
+                    "index": "C",
+                    "name": "White Regions",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special",
+                        "greedy",
+                        "implementation"
+                    ],
+                    "solvedCount": 231
+                },
+                {
+                    "contestId": 2282,
+                    "index": "D",
+                    "name": "Exchange Log",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special",
+                        "constructive algorithms"
+                    ],
+                    "solvedCount": 155
+                },
+                {
+                    "contestId": 2282,
+                    "index": "E",
+                    "name": "Semester",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special",
+                        "binary search",
+                        "data structures",
+                        "dp"
+                    ],
+                    "solvedCount": 147
+                },
+                {
+                    "contestId": 2282,
+                    "index": "F",
+                    "name": "Beacons",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special",
+                        "dp",
+                        "greedy"
+                    ],
+                    "solvedCount": 89
+                },
+                {
+                    "contestId": 2282,
+                    "index": "G",
+                    "name": "Exam Preparation",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special",
+                        "greedy",
+                        "two pointers"
+                    ],
+                    "solvedCount": 43
+                },
+                {
+                    "contestId": 2282,
+                    "index": "H",
+                    "name": "Minimum Initial String",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special"
+                    ],
+                    "solvedCount": 17
+                },
+                {
+                    "contestId": 2282,
+                    "index": "I",
+                    "name": "Devices on a Circle",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special"
+                    ],
+                    "solvedCount": 13
+                },
+                {
+                    "contestId": 2282,
+                    "index": "J",
+                    "name": "Shifting Points",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "*special"
+                    ],
+                    "solvedCount": 9
+                }
+            ]
+        },
+        {
+            "id": 2286,
+            "name": "Kotlin Heroes: Practice 15",
+            "type": "ICPC",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 604800,
+            "startTimeSeconds": 1796135400,
+            "relativeTimeSeconds": 655579,
+            "div": "kotlin"
+        },
+        {
+            "id": 2297,
+            "name": "Codeforces Round (Div. 2)",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 7200,
+            "startTimeSeconds": 1797345300,
+            "relativeTimeSeconds": -554321
+        },
+        {
             "id": 2293,
             "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
             "type": "ICPC",
@@ -193104,48 +193250,38 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797258900,
-            "relativeTimeSeconds": -738206
+            "relativeTimeSeconds": -467921
+        },
+        {
+            "id": 2296,
+            "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+            "type": "ICPC",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 18000,
+            "startTimeSeconds": 1797149100,
+            "relativeTimeSeconds": -358121
         },
         {
             "id": 2295,
-            "name": "Codeforces Round (Div. 3)",
+            "name": "Codeforces Round 1140 (Div. 3)",
             "type": "ICPC",
             "phase": "BEFORE",
             "frozen": false,
             "durationSeconds": 8100,
             "startTimeSeconds": 1796999700,
-            "relativeTimeSeconds": -479006
-        },
-        {
-            "id": 2282,
-            "name": "Kotlin Heroes: Episode 15",
-            "type": "ICPC",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 9000,
-            "startTimeSeconds": 1796740500,
-            "relativeTimeSeconds": -219806
+            "relativeTimeSeconds": -208721
         },
         {
             "id": 2291,
             "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
             "type": "IOI",
-            "phase": "BEFORE",
+            "phase": "CODING",
             "frozen": false,
             "durationSeconds": 1209600,
             "startTimeSeconds": 1796727600,
-            "relativeTimeSeconds": -206906
-        },
-        {
-            "id": 2286,
-            "name": "Kotlin Heroes: Practice 15",
-            "type": "ICPC",
-            "phase": "CODING",
-            "frozen": false,
-            "durationSeconds": 604800,
-            "startTimeSeconds": 1796135400,
-            "relativeTimeSeconds": 385293
+            "relativeTimeSeconds": 63378
         }
     ],
-    "last_updated": "2026-12-06T01:32:13.984222+00:00"
+    "last_updated": "2026-12-09T04:36:31.052370+00:00"
 }

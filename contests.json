@@ -193233,6 +193233,102 @@
             "div": "kotlin"
         },
         {
+            "id": 2295,
+            "name": "Codeforces Round 1140 (Div. 3)",
+            "type": "ICPC",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 8100,
+            "startTimeSeconds": 1797000300,
+            "relativeTimeSeconds": 70877,
+            "div": "3",
+            "problems": [
+                {
+                    "contestId": 2295,
+                    "index": "A",
+                    "name": "Keys and Lockers",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "implementation",
+                        "math"
+                    ],
+                    "solvedCount": 15890
+                },
+                {
+                    "contestId": 2295,
+                    "index": "B",
+                    "name": "Banana Boxes",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "implementation",
+                        "math",
+                        "sortings"
+                    ],
+                    "solvedCount": 13290
+                },
+                {
+                    "contestId": 2295,
+                    "index": "C",
+                    "name": "Tedious Problem",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "dp",
+                        "greedy"
+                    ],
+                    "solvedCount": 10710
+                },
+                {
+                    "contestId": 2295,
+                    "index": "D",
+                    "name": "Big Jumps",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "bitmasks",
+                        "constructive algorithms"
+                    ],
+                    "solvedCount": 7028
+                },
+                {
+                    "contestId": 2295,
+                    "index": "E",
+                    "name": "Division Path",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "dp",
+                        "graphs"
+                    ],
+                    "solvedCount": 4241
+                },
+                {
+                    "contestId": 2295,
+                    "index": "F",
+                    "name": "Monkey Jumps",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "binary search",
+                        "dfs and similar",
+                        "graphs",
+                        "implementation",
+                        "shortest paths",
+                        "two pointers"
+                    ],
+                    "solvedCount": 1175
+                },
+                {
+                    "contestId": 2295,
+                    "index": "G",
+                    "name": "Shortest Statement Ever",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "combinatorics",
+                        "math",
+                        "number theory"
+                    ],
+                    "solvedCount": 496
+                }
+            ]
+        },
+        {
             "id": 2297,
             "name": "Codeforces Round (Div. 2)",
             "type": "CF",
@@ -193240,7 +193336,7 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797345300,
-            "relativeTimeSeconds": -554321
+            "relativeTimeSeconds": -274123
         },
         {
             "id": 2293,
@@ -193250,7 +193346,7 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797258900,
-            "relativeTimeSeconds": -467921
+            "relativeTimeSeconds": -187723
         },
         {
             "id": 2296,
@@ -193260,17 +193356,7 @@
             "frozen": false,
             "durationSeconds": 18000,
             "startTimeSeconds": 1797149100,
-            "relativeTimeSeconds": -358121
-        },
-        {
-            "id": 2295,
-            "name": "Codeforces Round 1140 (Div. 3)",
-            "type": "ICPC",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 8100,
-            "startTimeSeconds": 1796999700,
-            "relativeTimeSeconds": -208721
+            "relativeTimeSeconds": -77923
         },
         {
             "id": 2291,
@@ -193280,8 +193366,8 @@
             "frozen": false,
             "durationSeconds": 1209600,
             "startTimeSeconds": 1796727600,
-            "relativeTimeSeconds": 63378
+            "relativeTimeSeconds": 343577
         }
     ],
-    "last_updated": "2026-12-09T04:36:31.052370+00:00"
+    "last_updated": "2026-12-12T10:26:58.472581+00:00"
 }

@@ -193329,14 +193329,182 @@
             ]
         },
         {
+            "id": 2296,
+            "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+            "type": "ICPC",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 18000,
+            "startTimeSeconds": 1797149100,
+            "relativeTimeSeconds": 89399,
+            "div": "",
+            "problems": [
+                {
+                    "contestId": 2296,
+                    "index": "A",
+                    "name": "Arcade Lights",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "bitmasks",
+                        "greedy"
+                    ],
+                    "solvedCount": 478
+                },
+                {
+                    "contestId": 2296,
+                    "index": "B",
+                    "name": "Broken Log",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "binary search",
+                        "brute force",
+                        "dfs and similar",
+                        "graphs",
+                        "math",
+                        "number theory"
+                    ],
+                    "solvedCount": 103
+                },
+                {
+                    "contestId": 2296,
+                    "index": "C",
+                    "name": "Cactus Oracle",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "interactive",
+                        "trees"
+                    ],
+                    "solvedCount": 12
+                },
+                {
+                    "contestId": 2296,
+                    "index": "D",
+                    "name": "DevOps Best Practices 2",
+                    "type": "PROGRAMMING",
+                    "tags": [],
+                    "solvedCount": 856
+                },
+                {
+                    "contestId": 2296,
+                    "index": "E",
+                    "name": "Enchanted Typewriter",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "strings"
+                    ],
+                    "solvedCount": 686
+                },
+                {
+                    "contestId": 2296,
+                    "index": "F",
+                    "name": "Final Answer",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "games",
+                        "math",
+                        "probabilities"
+                    ],
+                    "solvedCount": 575
+                },
+                {
+                    "contestId": 2296,
+                    "index": "G",
+                    "name": "Garland Giveaway",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "dfs and similar",
+                        "graphs",
+                        "greedy",
+                        "math",
+                        "number theory",
+                        "trees"
+                    ],
+                    "solvedCount": 326
+                },
+                {
+                    "contestId": 2296,
+                    "index": "H",
+                    "name": "Hannibal's Hammocks",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "geometry"
+                    ],
+                    "solvedCount": 146
+                },
+                {
+                    "contestId": 2296,
+                    "index": "I",
+                    "name": "Ice Skating",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "binary search",
+                        "dp",
+                        "two pointers"
+                    ],
+                    "solvedCount": 111
+                },
+                {
+                    "contestId": 2296,
+                    "index": "J",
+                    "name": "Janus's Lock",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "math",
+                        "sortings"
+                    ],
+                    "solvedCount": 8
+                },
+                {
+                    "contestId": 2296,
+                    "index": "K",
+                    "name": "Kirino's Patrol",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures",
+                        "dp",
+                        "geometry"
+                    ],
+                    "solvedCount": 10
+                },
+                {
+                    "contestId": 2296,
+                    "index": "L",
+                    "name": "Library of Infinity",
+                    "type": "PROGRAMMING",
+                    "tags": [],
+                    "solvedCount": 10
+                },
+                {
+                    "contestId": 2296,
+                    "index": "M",
+                    "name": "Matching Skies",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "constructive algorithms"
+                    ],
+                    "solvedCount": 60
+                }
+            ]
+        },
+        {
+            "id": 2298,
+            "name": "Codeforces Round 1142 (Div. 3)",
+            "type": "ICPC",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 8100,
+            "startTimeSeconds": 1797950100,
+            "relativeTimeSeconds": -711601
+        },
+        {
             "id": 2297,
-            "name": "Codeforces Round (Div. 2)",
+            "name": "Codeforces Round 1141 (Div. 2)",
             "type": "CF",
             "phase": "BEFORE",
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797345300,
-            "relativeTimeSeconds": -274123
+            "relativeTimeSeconds": -106801
         },
         {
             "id": 2293,
@@ -193346,17 +193514,7 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797258900,
-            "relativeTimeSeconds": -187723
-        },
-        {
-            "id": 2296,
-            "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-            "type": "ICPC",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 18000,
-            "startTimeSeconds": 1797149100,
-            "relativeTimeSeconds": -77923
+            "relativeTimeSeconds": -20402
         },
         {
             "id": 2291,
@@ -193366,8 +193524,8 @@
             "frozen": false,
             "durationSeconds": 1209600,
             "startTimeSeconds": 1796727600,
-            "relativeTimeSeconds": 343577
+            "relativeTimeSeconds": 510899
         }
     ],
-    "last_updated": "2026-12-12T10:26:58.472581+00:00"
+    "last_updated": "2026-12-14T08:55:36.166670+00:00"
 }

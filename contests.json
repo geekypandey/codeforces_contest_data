@@ -193487,34 +193487,262 @@
             ]
         },
         {
-            "id": 2298,
-            "name": "Codeforces Round 1142 (Div. 3)",
-            "type": "ICPC",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 8100,
-            "startTimeSeconds": 1797950100,
-            "relativeTimeSeconds": -711601
-        },
-        {
             "id": 2297,
             "name": "Codeforces Round 1141 (Div. 2)",
             "type": "CF",
-            "phase": "BEFORE",
+            "phase": "FINISHED",
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797345300,
-            "relativeTimeSeconds": -106801
+            "relativeTimeSeconds": 66782,
+            "div": "2",
+            "problems": [
+                {
+                    "contestId": 2297,
+                    "index": "A",
+                    "name": "Insert a Number",
+                    "type": "PROGRAMMING",
+                    "points": 500.0,
+                    "tags": [
+                        "greedy"
+                    ],
+                    "solvedCount": 8605
+                },
+                {
+                    "contestId": 2297,
+                    "index": "B",
+                    "name": "Cut by GCD",
+                    "type": "PROGRAMMING",
+                    "points": 1000.0,
+                    "tags": [
+                        "math",
+                        "number theory"
+                    ],
+                    "solvedCount": 6969
+                },
+                {
+                    "contestId": 2297,
+                    "index": "C",
+                    "name": "MEX and XOR",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "tags": [
+                        "bitmasks",
+                        "math"
+                    ],
+                    "solvedCount": 5853
+                },
+                {
+                    "contestId": 2297,
+                    "index": "D1",
+                    "name": "Add and Protect (easy version)",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "tags": [
+                        "math",
+                        "number theory"
+                    ],
+                    "solvedCount": 3054
+                },
+                {
+                    "contestId": 2297,
+                    "index": "D2",
+                    "name": "Add and Protect (hard version)",
+                    "type": "PROGRAMMING",
+                    "points": 750.0,
+                    "tags": [
+                        "chinese remainder theorem",
+                        "math",
+                        "number theory"
+                    ],
+                    "solvedCount": 959
+                },
+                {
+                    "contestId": 2297,
+                    "index": "E",
+                    "name": "Array Generator",
+                    "type": "PROGRAMMING",
+                    "points": 2500.0,
+                    "tags": [
+                        "dfs and similar",
+                        "dsu",
+                        "graphs",
+                        "hashing",
+                        "implementation",
+                        "trees"
+                    ],
+                    "solvedCount": 184
+                },
+                {
+                    "contestId": 2297,
+                    "index": "F",
+                    "name": "Left Right, Right Left...",
+                    "type": "PROGRAMMING",
+                    "points": 3250.0,
+                    "tags": [
+                        "data structures",
+                        "two pointers"
+                    ],
+                    "solvedCount": 124
+                }
+            ]
         },
         {
             "id": 2293,
             "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
             "type": "ICPC",
-            "phase": "BEFORE",
+            "phase": "FINISHED",
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1797258900,
-            "relativeTimeSeconds": -20402
+            "relativeTimeSeconds": 153182,
+            "div": "2",
+            "problems": [
+                {
+                    "contestId": 2293,
+                    "index": "A",
+                    "name": "Sticky Key",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "implementation",
+                        "strings"
+                    ],
+                    "solvedCount": 11219
+                },
+                {
+                    "contestId": 2293,
+                    "index": "B",
+                    "name": "Divisibility and XOR",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "bitmasks",
+                        "constructive algorithms",
+                        "math"
+                    ],
+                    "solvedCount": 7947
+                },
+                {
+                    "contestId": 2293,
+                    "index": "C",
+                    "name": "Suitable Pairs",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "binary search",
+                        "data structures",
+                        "implementation",
+                        "math",
+                        "two pointers"
+                    ],
+                    "solvedCount": 5824
+                },
+                {
+                    "contestId": 2293,
+                    "index": "D",
+                    "name": "Weight of All Permutations",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "combinatorics",
+                        "math"
+                    ],
+                    "solvedCount": 2964
+                },
+                {
+                    "contestId": 2293,
+                    "index": "E",
+                    "name": "Subsegment Inversion",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "bitmasks",
+                        "divide and conquer",
+                        "hashing",
+                        "meet-in-the-middle",
+                        "probabilities",
+                        "shortest paths",
+                        "trees"
+                    ],
+                    "solvedCount": 484
+                },
+                {
+                    "contestId": 2293,
+                    "index": "F",
+                    "name": "Minus 1 and Minus 2",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures"
+                    ],
+                    "solvedCount": 66
+                }
+            ]
+        },
+        {
+            "id": 2301,
+            "name": "Good Bye 2026",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1798554900,
+            "relativeTimeSeconds": -1142818
+        },
+        {
+            "id": 2300,
+            "name": "Codeforces Round (Div. 2)",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 7200,
+            "startTimeSeconds": 1798295700,
+            "relativeTimeSeconds": -883618
+        },
+        {
+            "id": 2305,
+            "name": "Codeforces Round (Div. 3)",
+            "type": "ICPC",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 9000,
+            "startTimeSeconds": 1798122900,
+            "relativeTimeSeconds": -710818
+        },
+        {
+            "id": 2302,
+            "name": "Codeforces Round 1142 (Div. 1)",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1797950100,
+            "relativeTimeSeconds": -538018
+        },
+        {
+            "id": 2303,
+            "name": "Codeforces Round 1142 (Div. 2)",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1797950100,
+            "relativeTimeSeconds": -538018
+        },
+        {
+            "id": 2304,
+            "name": "Codeforces Round 1142 (Div. 3)",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1797950100,
+            "relativeTimeSeconds": -538018
+        },
+        {
+            "id": 2299,
+            "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+            "type": "ICPC",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 18000,
+            "startTimeSeconds": 1797757500,
+            "relativeTimeSeconds": -345418
         },
         {
             "id": 2291,
@@ -193524,8 +193752,8 @@
             "frozen": false,
             "durationSeconds": 1209600,
             "startTimeSeconds": 1796727600,
-            "relativeTimeSeconds": 510899
+            "relativeTimeSeconds": 684482
         }
     ],
-    "last_updated": "2026-12-14T08:55:36.166670+00:00"
+    "last_updated": "2026-12-16T09:08:51.990602+00:00"
 }

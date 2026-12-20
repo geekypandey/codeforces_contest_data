@@ -193675,6 +193675,186 @@
             ]
         },
         {
+            "id": 2299,
+            "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+            "type": "ICPC",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 18000,
+            "freezeDurationSeconds": 3600,
+            "startTimeSeconds": 1797757500,
+            "relativeTimeSeconds": 50769,
+            "div": "",
+            "problems": [
+                {
+                    "contestId": 2299,
+                    "index": "A",
+                    "name": "Messy Candles",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures"
+                    ],
+                    "solvedCount": 718
+                },
+                {
+                    "contestId": 2299,
+                    "index": "B",
+                    "name": "Bead Necklaces",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "math"
+                    ],
+                    "solvedCount": 360
+                },
+                {
+                    "contestId": 2299,
+                    "index": "C",
+                    "name": "Railway Modernization",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "dp",
+                        "graphs"
+                    ],
+                    "solvedCount": 230
+                },
+                {
+                    "contestId": 2299,
+                    "index": "D",
+                    "name": "Night Tours",
+                    "type": "PROGRAMMING",
+                    "tags": [],
+                    "solvedCount": 103
+                },
+                {
+                    "contestId": 2299,
+                    "index": "E",
+                    "name": "Good Order",
+                    "type": "PROGRAMMING",
+                    "tags": [],
+                    "solvedCount": 677
+                },
+                {
+                    "contestId": 2299,
+                    "index": "F",
+                    "name": "Connect the Dots",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "2-sat",
+                        "geometry"
+                    ],
+                    "solvedCount": 49
+                },
+                {
+                    "contestId": 2299,
+                    "index": "G",
+                    "name": "Christmas Tree Decoration",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures",
+                        "graphs",
+                        "greedy"
+                    ],
+                    "solvedCount": 65
+                },
+                {
+                    "contestId": 2299,
+                    "index": "H",
+                    "name": "Harry Doing Pottery",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures"
+                    ],
+                    "solvedCount": 29
+                },
+                {
+                    "contestId": 2299,
+                    "index": "I",
+                    "name": "The Hole Story",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "geometry",
+                        "greedy"
+                    ],
+                    "solvedCount": 419
+                },
+                {
+                    "contestId": 2299,
+                    "index": "J",
+                    "name": "Ranking LLMs",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "binary search",
+                        "brute force",
+                        "sortings"
+                    ],
+                    "solvedCount": 479
+                },
+                {
+                    "contestId": 2299,
+                    "index": "K",
+                    "name": "Lily Pads",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "graphs",
+                        "math"
+                    ],
+                    "solvedCount": 244
+                },
+                {
+                    "contestId": 2299,
+                    "index": "L",
+                    "name": "Packing Hats",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures",
+                        "greedy"
+                    ],
+                    "solvedCount": 366
+                },
+                {
+                    "contestId": 2299,
+                    "index": "M",
+                    "name": "Cable Car Survey",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures",
+                        "geometry"
+                    ],
+                    "solvedCount": 69
+                },
+                {
+                    "contestId": 2299,
+                    "index": "N",
+                    "name": "Convex Frogs",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "geometry"
+                    ],
+                    "solvedCount": 12
+                }
+            ]
+        },
+        {
+            "id": 2307,
+            "name": "Codeforces Round (Div. 2)",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 7200,
+            "startTimeSeconds": 1799332500,
+            "relativeTimeSeconds": -1524231
+        },
+        {
+            "id": 2306,
+            "name": "Hello 2027",
+            "type": "CF",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1799159700,
+            "relativeTimeSeconds": -1351431
+        },
+        {
             "id": 2301,
             "name": "Good Bye 2026",
             "type": "CF",
@@ -193682,27 +193862,27 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1798554900,
-            "relativeTimeSeconds": -1142818
+            "relativeTimeSeconds": -746631
         },
         {
             "id": 2300,
-            "name": "Codeforces Round (Div. 2)",
+            "name": "Codeforces Round 1144 (Div. 2)",
             "type": "CF",
             "phase": "BEFORE",
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1798295700,
-            "relativeTimeSeconds": -883618
+            "relativeTimeSeconds": -487431
         },
         {
             "id": 2305,
-            "name": "Codeforces Round (Div. 3)",
+            "name": "Codeforces Round 1143 (Div. 3)",
             "type": "ICPC",
             "phase": "BEFORE",
             "frozen": false,
             "durationSeconds": 9000,
             "startTimeSeconds": 1798122900,
-            "relativeTimeSeconds": -710818
+            "relativeTimeSeconds": -314631
         },
         {
             "id": 2302,
@@ -193712,7 +193892,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1797950100,
-            "relativeTimeSeconds": -538018
+            "relativeTimeSeconds": -141832
         },
         {
             "id": 2303,
@@ -193722,7 +193902,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1797950100,
-            "relativeTimeSeconds": -538018
+            "relativeTimeSeconds": -141832
         },
         {
             "id": 2304,
@@ -193732,17 +193912,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1797950100,
-            "relativeTimeSeconds": -538018
-        },
-        {
-            "id": 2299,
-            "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-            "type": "ICPC",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 18000,
-            "startTimeSeconds": 1797757500,
-            "relativeTimeSeconds": -345418
+            "relativeTimeSeconds": -141832
         },
         {
             "id": 2291,
@@ -193752,8 +193922,8 @@
             "frozen": false,
             "durationSeconds": 1209600,
             "startTimeSeconds": 1796727600,
-            "relativeTimeSeconds": 684482
+            "relativeTimeSeconds": 1080668
         }
     ],
-    "last_updated": "2026-12-16T09:08:51.990602+00:00"
+    "last_updated": "2026-12-20T23:11:49.588620+00:00"
 }

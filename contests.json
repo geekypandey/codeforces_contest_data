@@ -193835,6 +193835,263 @@
             ]
         },
         {
+            "id": 2302,
+            "name": "Codeforces Round 1142 (Div. 1)",
+            "type": "CF",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1797950100,
+            "relativeTimeSeconds": 34682,
+            "div": "1",
+            "problems": [
+                {
+                    "contestId": 2302,
+                    "index": "A",
+                    "name": "Ooowl",
+                    "type": "PROGRAMMING",
+                    "points": 500.0,
+                    "tags": [
+                        "binary search",
+                        "greedy",
+                        "strings"
+                    ],
+                    "solvedCount": 7954
+                },
+                {
+                    "contestId": 2302,
+                    "index": "B",
+                    "name": "Monkey on Trees (Hard Version)",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "tags": [
+                        "dp",
+                        "flows",
+                        "greedy"
+                    ],
+                    "solvedCount": 1654
+                },
+                {
+                    "contestId": 2302,
+                    "index": "C",
+                    "name": "Respected Bosses",
+                    "type": "PROGRAMMING",
+                    "points": 1750.0,
+                    "tags": [
+                        "constructive algorithms",
+                        "dfs and similar",
+                        "trees"
+                    ],
+                    "solvedCount": 550
+                },
+                {
+                    "contestId": 2302,
+                    "index": "D1",
+                    "name": "Second Derivative (Permutation)",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "tags": [
+                        "binary search",
+                        "constructive algorithms",
+                        "math"
+                    ],
+                    "solvedCount": 783
+                },
+                {
+                    "contestId": 2302,
+                    "index": "D2",
+                    "name": "Second Derivative (Arbitrary Array)",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "tags": [
+                        "binary search",
+                        "constructive algorithms",
+                        "dp",
+                        "geometry",
+                        "math",
+                        "sortings"
+                    ],
+                    "solvedCount": 222
+                },
+                {
+                    "contestId": 2302,
+                    "index": "E",
+                    "name": "Acyclic to Acyclic",
+                    "type": "PROGRAMMING",
+                    "points": 2250.0,
+                    "tags": [
+                        "constructive algorithms",
+                        "graphs",
+                        "sortings"
+                    ],
+                    "solvedCount": 270
+                },
+                {
+                    "contestId": 2302,
+                    "index": "F1",
+                    "name": "Unique Bid Auction (Easy Version)",
+                    "type": "PROGRAMMING",
+                    "points": 2500.0,
+                    "tags": [
+                        "constructive algorithms",
+                        "graph matchings"
+                    ],
+                    "solvedCount": 48
+                },
+                {
+                    "contestId": 2302,
+                    "index": "F2",
+                    "name": "Unique Bid Auction (Hard Version)",
+                    "type": "PROGRAMMING",
+                    "points": 1500.0,
+                    "tags": [
+                        "constructive algorithms",
+                        "greedy",
+                        "sortings"
+                    ],
+                    "solvedCount": 24
+                },
+                {
+                    "contestId": 2302,
+                    "index": "G",
+                    "name": "Reversing Tree Edges",
+                    "type": "PROGRAMMING",
+                    "points": 2750.0,
+                    "tags": [
+                        "dp",
+                        "sortings",
+                        "trees"
+                    ],
+                    "solvedCount": 13
+                },
+                {
+                    "contestId": 2302,
+                    "index": "H",
+                    "name": "Scales Game",
+                    "type": "PROGRAMMING",
+                    "points": 3500.0,
+                    "tags": [
+                        "data structures",
+                        "dp",
+                        "games",
+                        "greedy"
+                    ],
+                    "solvedCount": 18
+                }
+            ]
+        },
+        {
+            "id": 2303,
+            "name": "Codeforces Round 1142 (Div. 2)",
+            "type": "CF",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1797950100,
+            "relativeTimeSeconds": 34682,
+            "div": "2",
+            "problems": [
+                {
+                    "contestId": 2303,
+                    "index": "A",
+                    "name": "The Last Piece",
+                    "type": "PROGRAMMING",
+                    "points": 500.0,
+                    "tags": [
+                        "greedy",
+                        "math",
+                        "strings"
+                    ],
+                    "solvedCount": 13638
+                },
+                {
+                    "contestId": 2303,
+                    "index": "C",
+                    "name": "One-Step Shuffle",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "tags": [
+                        "dp"
+                    ],
+                    "solvedCount": 4815
+                },
+                {
+                    "contestId": 2303,
+                    "index": "D1",
+                    "name": "Monkey on Trees (Easy Version)",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "tags": [
+                        "data structures",
+                        "dp",
+                        "greedy"
+                    ],
+                    "solvedCount": 4066
+                }
+            ]
+        },
+        {
+            "id": 2304,
+            "name": "Codeforces Round 1142 (Div. 3)",
+            "type": "CF",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1797950100,
+            "relativeTimeSeconds": 34682,
+            "div": "3",
+            "problems": [
+                {
+                    "contestId": 2304,
+                    "index": "A",
+                    "name": "Tired Knights",
+                    "type": "PROGRAMMING",
+                    "points": 500.0,
+                    "tags": [
+                        "greedy",
+                        "implementation"
+                    ],
+                    "solvedCount": 13245
+                },
+                {
+                    "contestId": 2304,
+                    "index": "C",
+                    "name": "Minimum Difference",
+                    "type": "PROGRAMMING",
+                    "points": 1000.0,
+                    "tags": [
+                        "constructive algorithms",
+                        "math"
+                    ],
+                    "solvedCount": 9773
+                },
+                {
+                    "contestId": 2304,
+                    "index": "G1",
+                    "name": "Second Derivative (Permutation, Small Constraints)",
+                    "type": "PROGRAMMING",
+                    "points": 1500.0,
+                    "tags": [
+                        "brute force",
+                        "constructive algorithms",
+                        "math"
+                    ],
+                    "solvedCount": 674
+                }
+            ]
+        },
+        {
+            "id": 2291,
+            "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
+            "type": "IOI",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 1209600,
+            "startTimeSeconds": 1796727600,
+            "relativeTimeSeconds": 1257182,
+            "div": ""
+        },
+        {
             "id": 2307,
             "name": "Codeforces Round (Div. 2)",
             "type": "CF",
@@ -193842,7 +194099,7 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1799332500,
-            "relativeTimeSeconds": -1524231
+            "relativeTimeSeconds": -1347718
         },
         {
             "id": 2306,
@@ -193852,7 +194109,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1799159700,
-            "relativeTimeSeconds": -1351431
+            "relativeTimeSeconds": -1174918
         },
         {
             "id": 2301,
@@ -193862,7 +194119,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1798554900,
-            "relativeTimeSeconds": -746631
+            "relativeTimeSeconds": -570118
         },
         {
             "id": 2300,
@@ -193872,7 +194129,7 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1798295700,
-            "relativeTimeSeconds": -487431
+            "relativeTimeSeconds": -310918
         },
         {
             "id": 2305,
@@ -193882,48 +194139,8 @@
             "frozen": false,
             "durationSeconds": 9000,
             "startTimeSeconds": 1798122900,
-            "relativeTimeSeconds": -314631
-        },
-        {
-            "id": 2302,
-            "name": "Codeforces Round 1142 (Div. 1)",
-            "type": "CF",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 10800,
-            "startTimeSeconds": 1797950100,
-            "relativeTimeSeconds": -141832
-        },
-        {
-            "id": 2303,
-            "name": "Codeforces Round 1142 (Div. 2)",
-            "type": "CF",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 10800,
-            "startTimeSeconds": 1797950100,
-            "relativeTimeSeconds": -141832
-        },
-        {
-            "id": 2304,
-            "name": "Codeforces Round 1142 (Div. 3)",
-            "type": "CF",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 10800,
-            "startTimeSeconds": 1797950100,
-            "relativeTimeSeconds": -141832
-        },
-        {
-            "id": 2291,
-            "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-            "type": "IOI",
-            "phase": "CODING",
-            "frozen": false,
-            "durationSeconds": 1209600,
-            "startTimeSeconds": 1796727600,
-            "relativeTimeSeconds": 1080668
+            "relativeTimeSeconds": -138118
         }
     ],
-    "last_updated": "2026-12-20T23:11:49.588620+00:00"
+    "last_updated": "2026-12-23T00:13:32.025262+00:00"
 }

@@ -194092,6 +194092,128 @@
             "div": ""
         },
         {
+            "id": 2305,
+            "name": "Codeforces Round 1143 (Div. 3)",
+            "type": "ICPC",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 9000,
+            "startTimeSeconds": 1798123500,
+            "relativeTimeSeconds": 33240,
+            "div": "3",
+            "problems": [
+                {
+                    "contestId": 2305,
+                    "index": "A",
+                    "name": "Quiet-Hour Alarm",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "brute force",
+                        "implementation"
+                    ],
+                    "solvedCount": 15126
+                },
+                {
+                    "contestId": 2305,
+                    "index": "B",
+                    "name": "Stable Wall",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "greedy",
+                        "implementation",
+                        "sortings"
+                    ],
+                    "solvedCount": 11416
+                },
+                {
+                    "contestId": 2305,
+                    "index": "C",
+                    "name": "Who Clapped?",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "greedy",
+                        "implementation",
+                        "math"
+                    ],
+                    "solvedCount": 8636
+                },
+                {
+                    "contestId": 2305,
+                    "index": "D",
+                    "name": "Separate Lily Pads",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "bitmasks",
+                        "data structures",
+                        "greedy"
+                    ],
+                    "solvedCount": 5124
+                },
+                {
+                    "contestId": 2305,
+                    "index": "E",
+                    "name": "No Trace",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "combinatorics",
+                        "data structures",
+                        "sortings"
+                    ],
+                    "solvedCount": 3918
+                },
+                {
+                    "contestId": 2305,
+                    "index": "F",
+                    "name": "Tour Guides",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "data structures",
+                        "dp",
+                        "greedy"
+                    ],
+                    "solvedCount": 2107
+                },
+                {
+                    "contestId": 2305,
+                    "index": "G1",
+                    "name": "Leaf Fall and a Bird (Easy Version)",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "dfs and similar",
+                        "dp",
+                        "greedy",
+                        "trees"
+                    ],
+                    "solvedCount": 1406
+                },
+                {
+                    "contestId": 2305,
+                    "index": "G2",
+                    "name": "Leaf Fall and a Bird (Hard Version)",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "dfs and similar",
+                        "dp",
+                        "greedy",
+                        "trees"
+                    ],
+                    "solvedCount": 988
+                },
+                {
+                    "contestId": 2305,
+                    "index": "H",
+                    "name": "Tool Rental",
+                    "type": "PROGRAMMING",
+                    "tags": [
+                        "bitmasks",
+                        "dp",
+                        "greedy"
+                    ],
+                    "solvedCount": 286
+                }
+            ]
+        },
+        {
             "id": 2307,
             "name": "Codeforces Round (Div. 2)",
             "type": "CF",
@@ -194099,7 +194221,7 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1799332500,
-            "relativeTimeSeconds": -1347718
+            "relativeTimeSeconds": -1175760
         },
         {
             "id": 2306,
@@ -194109,7 +194231,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1799159700,
-            "relativeTimeSeconds": -1174918
+            "relativeTimeSeconds": -1002960
         },
         {
             "id": 2301,
@@ -194119,7 +194241,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1798554900,
-            "relativeTimeSeconds": -570118
+            "relativeTimeSeconds": -398160
         },
         {
             "id": 2300,
@@ -194129,18 +194251,8 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1798295700,
-            "relativeTimeSeconds": -310918
-        },
-        {
-            "id": 2305,
-            "name": "Codeforces Round 1143 (Div. 3)",
-            "type": "ICPC",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 9000,
-            "startTimeSeconds": 1798122900,
-            "relativeTimeSeconds": -138118
+            "relativeTimeSeconds": -138960
         }
     ],
-    "last_updated": "2026-12-23T00:13:32.025262+00:00"
+    "last_updated": "2026-12-24T23:59:10.286996+00:00"
 }

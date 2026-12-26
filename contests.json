@@ -194214,6 +194214,97 @@
             ]
         },
         {
+            "id": 2300,
+            "name": "Codeforces Round 1144 (Div. 2)",
+            "type": "CF",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 7200,
+            "startTimeSeconds": 1798296300,
+            "relativeTimeSeconds": 31361,
+            "div": "2",
+            "problems": [
+                {
+                    "contestId": 2300,
+                    "index": "A",
+                    "name": "Blue Candies Only",
+                    "type": "PROGRAMMING",
+                    "points": 500.0,
+                    "tags": [
+                        "brute force",
+                        "greedy",
+                        "implementation"
+                    ],
+                    "solvedCount": 10219
+                },
+                {
+                    "contestId": 2300,
+                    "index": "B",
+                    "name": "Fish Love Bottle",
+                    "type": "PROGRAMMING",
+                    "points": 1000.0,
+                    "tags": [
+                        "games",
+                        "greedy",
+                        "math"
+                    ],
+                    "solvedCount": 7883
+                },
+                {
+                    "contestId": 2300,
+                    "index": "C",
+                    "name": "Between Neighbors",
+                    "type": "PROGRAMMING",
+                    "points": 1500.0,
+                    "tags": [
+                        "binary search",
+                        "data structures",
+                        "implementation"
+                    ],
+                    "solvedCount": 4173
+                },
+                {
+                    "contestId": 2300,
+                    "index": "D",
+                    "name": "As for Me, I Like Myself Very Much",
+                    "type": "PROGRAMMING",
+                    "points": 1500.0,
+                    "tags": [
+                        "combinatorics",
+                        "math",
+                        "sortings"
+                    ],
+                    "solvedCount": 3163
+                },
+                {
+                    "contestId": 2300,
+                    "index": "E",
+                    "name": "Pochita the Rock!",
+                    "type": "PROGRAMMING",
+                    "points": 2000.0,
+                    "tags": [
+                        "interactive",
+                        "two pointers"
+                    ],
+                    "solvedCount": 1207
+                },
+                {
+                    "contestId": 2300,
+                    "index": "F",
+                    "name": "Dead Explosion Permutation",
+                    "type": "PROGRAMMING",
+                    "points": 2500.0,
+                    "tags": [
+                        "constructive algorithms",
+                        "greedy",
+                        "sortings",
+                        "two pointers"
+                    ],
+                    "solvedCount": 140
+                }
+            ]
+        },
+        {
             "id": 2307,
             "name": "Codeforces Round (Div. 2)",
             "type": "CF",
@@ -194221,7 +194312,7 @@
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1799332500,
-            "relativeTimeSeconds": -1175760
+            "relativeTimeSeconds": -1004839
         },
         {
             "id": 2306,
@@ -194231,7 +194322,7 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1799159700,
-            "relativeTimeSeconds": -1002960
+            "relativeTimeSeconds": -832039
         },
         {
             "id": 2301,
@@ -194241,18 +194332,8 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1798554900,
-            "relativeTimeSeconds": -398160
-        },
-        {
-            "id": 2300,
-            "name": "Codeforces Round 1144 (Div. 2)",
-            "type": "CF",
-            "phase": "BEFORE",
-            "frozen": false,
-            "durationSeconds": 7200,
-            "startTimeSeconds": 1798295700,
-            "relativeTimeSeconds": -138960
+            "relativeTimeSeconds": -227240
         }
     ],
-    "last_updated": "2026-12-24T23:59:10.286996+00:00"
+    "last_updated": "2026-12-26T23:28:02.820739+00:00"
 }

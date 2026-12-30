@@ -194305,14 +194305,160 @@
             ]
         },
         {
+            "id": 2301,
+            "name": "Good Bye 2026",
+            "type": "CF",
+            "phase": "FINISHED",
+            "frozen": false,
+            "durationSeconds": 10800,
+            "startTimeSeconds": 1798554900,
+            "relativeTimeSeconds": 38340,
+            "div": "",
+            "problems": [
+                {
+                    "contestId": 2301,
+                    "index": "A",
+                    "name": "Deletion Game",
+                    "type": "PROGRAMMING",
+                    "points": 500.0,
+                    "rating": 800,
+                    "tags": [
+                        "2-sat",
+                        "brute force",
+                        "greedy",
+                        "sortings"
+                    ],
+                    "solvedCount": 15227
+                },
+                {
+                    "contestId": 2301,
+                    "index": "B",
+                    "name": "Eating Contest",
+                    "type": "PROGRAMMING",
+                    "points": 750.0,
+                    "rating": 800,
+                    "tags": [
+                        "games"
+                    ],
+                    "solvedCount": 12485
+                },
+                {
+                    "contestId": 2301,
+                    "index": "C",
+                    "name": "Learning Bitwise Operations",
+                    "type": "PROGRAMMING",
+                    "points": 1250.0,
+                    "rating": 1300,
+                    "tags": [
+                        "binary search",
+                        "bitmasks",
+                        "divide and conquer"
+                    ],
+                    "solvedCount": 6597
+                },
+                {
+                    "contestId": 2301,
+                    "index": "D",
+                    "name": "Blackboards",
+                    "type": "PROGRAMMING",
+                    "points": 1750.0,
+                    "rating": 1200,
+                    "tags": [
+                        "brute force",
+                        "math",
+                        "sortings"
+                    ],
+                    "solvedCount": 4309
+                },
+                {
+                    "contestId": 2301,
+                    "index": "E",
+                    "name": "Mooclear War",
+                    "type": "PROGRAMMING",
+                    "points": 2000.0,
+                    "rating": 1600,
+                    "tags": [
+                        "graphs",
+                        "shortest paths"
+                    ],
+                    "solvedCount": 2718
+                },
+                {
+                    "contestId": 2301,
+                    "index": "F",
+                    "name": "Prefix Pandemonium",
+                    "type": "PROGRAMMING",
+                    "points": 2750.0,
+                    "rating": 2200,
+                    "tags": [
+                        "combinatorics",
+                        "dp",
+                        "math"
+                    ],
+                    "solvedCount": 973
+                },
+                {
+                    "contestId": 2301,
+                    "index": "G",
+                    "name": "GCD Sorting",
+                    "type": "PROGRAMMING",
+                    "points": 3250.0,
+                    "rating": 2400,
+                    "tags": [
+                        "data structures",
+                        "graphs",
+                        "math",
+                        "number theory",
+                        "sortings"
+                    ],
+                    "solvedCount": 463
+                },
+                {
+                    "contestId": 2301,
+                    "index": "H",
+                    "name": "Eating Contest II",
+                    "type": "PROGRAMMING",
+                    "points": 4250.0,
+                    "rating": 2700,
+                    "tags": [
+                        "data structures",
+                        "dp"
+                    ],
+                    "solvedCount": 101
+                },
+                {
+                    "contestId": 2301,
+                    "index": "I",
+                    "name": "Circular Team Trades",
+                    "type": "PROGRAMMING",
+                    "points": 5000.0,
+                    "rating": 2300,
+                    "tags": [
+                        "binary search"
+                    ],
+                    "solvedCount": 38
+                }
+            ]
+        },
+        {
+            "id": 2308,
+            "name": "Educational Codeforces Round 198 (Rated for Div. 2)",
+            "type": "ICPC",
+            "phase": "BEFORE",
+            "frozen": false,
+            "durationSeconds": 7200,
+            "startTimeSeconds": 1799764500,
+            "relativeTimeSeconds": -1171260
+        },
+        {
             "id": 2307,
-            "name": "Codeforces Round (Div. 2)",
+            "name": "Codeforces Round 1145 (Div. 2)",
             "type": "CF",
             "phase": "BEFORE",
             "frozen": false,
             "durationSeconds": 7200,
             "startTimeSeconds": 1799332500,
-            "relativeTimeSeconds": -1004839
+            "relativeTimeSeconds": -739260
         },
         {
             "id": 2306,
@@ -194322,18 +194468,18 @@
             "frozen": false,
             "durationSeconds": 10800,
             "startTimeSeconds": 1799159700,
-            "relativeTimeSeconds": -832039
+            "relativeTimeSeconds": -566460
         },
         {
-            "id": 2301,
-            "name": "Good Bye 2026",
-            "type": "CF",
-            "phase": "BEFORE",
+            "id": 2291,
+            "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
+            "type": "IOI",
+            "phase": "SYSTEM_TEST",
             "frozen": false,
-            "durationSeconds": 10800,
-            "startTimeSeconds": 1798554900,
-            "relativeTimeSeconds": -227240
+            "durationSeconds": 1209600,
+            "startTimeSeconds": 1796727600,
+            "relativeTimeSeconds": 1865640
         }
     ],
-    "last_updated": "2026-12-26T23:28:02.820739+00:00"
+    "last_updated": "2026-12-30T01:14:43.810410+00:00"
 }
